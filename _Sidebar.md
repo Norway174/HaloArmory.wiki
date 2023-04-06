@@ -1,6 +1,6 @@
 # Custom features
 
-* Character Persistence
+* [Character Persistence](https://github.com/Norway174/HaloArmory/wiki/Character-Persistence)
 * Halo AI
 * HaloArmory
 * Halo Interface
