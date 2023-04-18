@@ -1,7 +1,7 @@
 # Custom features
 
 * [Character Persistence](https://github.com/Norway174/HaloArmory/wiki/Character-Persistence)
-* Halo AI
+* [Halo AI](https://github.com/Norway174/HaloArmory/wiki/Halo-AI)
 * Halo Armory
 * Halo Interface
 * Halo NPCs
