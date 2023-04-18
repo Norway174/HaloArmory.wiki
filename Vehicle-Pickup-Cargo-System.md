@@ -1,5 +1,14 @@
 For now, this system is only useable with console commands. Which can be bound to keys for quick access.
 
+The system works off a Whitelist for objects and entities it can pick up.
+Most commonly items on the list are:
+ * All Props
+ * Simfphys Vehicles
+ * Some smaller LFS Vehicles
+ * A lot Custom Entities
+
+If there is something that is not being picked up, that you think should be picked up. Feel free to create a new Issue request here: [Issue Tracker](https://github.com/Norway174/HaloArmory/issues)
+
 There are four commands to know related to the Cargo Pickup system;
 
 1. `VEHICLE.PickupHUD`
