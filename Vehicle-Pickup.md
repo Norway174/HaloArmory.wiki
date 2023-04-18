@@ -15,7 +15,7 @@ The commands are detailed below.
 
 This enables a blue "Sphere of Influence" on all compatible vehicles with the Cargo system.
 This is only a visual guide to help you line up things, to know where you have to put the cargo for it get locked.
-You don't have to enable the HUD first. It still works just a well without it.
+You don't have to enable the HUD first. It still works just a well without it. 
 
 ## `VEHICLE.Load`
 
@@ -51,3 +51,15 @@ Do note that the `true` parameter can be passed from `VEHICLE.ToggleLoad true` t
 Generally, if you only have one key to bind. This is the command that's suggested to bind to a key.
 You can bind a key like this: `bind h VEHICLE.ToggleLoad`
 Replace `h` with any one of your keys you want to use.
+
+
+## Images
+
+The Sphere of Influence visible of a selection of ground vehicles.
+![image](https://user-images.githubusercontent.com/4808657/232908658-0d689615-7932-40fc-80cf-4b3d0a1bbc7b.png)
+
+The Sphere of Influence visibible on a large selection of air vehicles, such as Pelicans and Phantoms.
+![image](https://user-images.githubusercontent.com/4808657/232909169-22f882ad-2fd7-48d7-9d5b-0342cc0cb7d2.png)
+
+Here is a preview of the HUD in the top left corner.
+![image](https://user-images.githubusercontent.com/4808657/232908907-0bb263c2-ce24-420d-b8ce-f9f55810b13d.png)
