@@ -7,6 +7,8 @@ There are four commands to know related to the Cargo Pickup system;
 3. `VEHICLE.UnLoad`
 4. `VEHICLE.ToggleLoad`
 
+![image](https://user-images.githubusercontent.com/4808657/232908302-643ee9e2-2295-4a48-a59b-543e79488b61.png)
+
 The commands are detailed below.
 
 ## `VEHICLE.PickupHUD`
