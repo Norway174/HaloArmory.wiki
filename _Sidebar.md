@@ -7,4 +7,4 @@
 * Halo NPCs
 * Halo Redux
 * Halo Ships
-* [Vehicle Pickup](https://github.com/Norway174/HaloArmory/wiki/Vehicle-Pickup)
+* [Vehicle Pickup / Cargo System](https://github.com/Norway174/HaloArmory/wiki/Vehicle-Pickup)
