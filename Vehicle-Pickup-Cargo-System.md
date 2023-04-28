@@ -46,8 +46,8 @@ This works similar to `VEHICLE.Load`, in that you have to look or be in a vehicl
 If there is nothing to unload, then nothing will happen.
 
 If you run the command `VEHICLE.UnLoad true`, it will drop any props that were picked up as frozen, as unfrozen.
-(NOTICE: There is currently a bug in the code, where the object will always drop as unfrozen, regardless of the input parameter.
-This will be fixed later.)
+(NOTICE: ~~There is currently a bug in the code, where the object will always drop as unfrozen, regardless of the input parameter.
+This will be fixed later.~~ This bug has been fixed!)
 
 ## `VEHICLE.ToggleLoad`
 
