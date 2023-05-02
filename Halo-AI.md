@@ -7,6 +7,15 @@ Currently, about 0.002 USD for every 750~ words.
 
 The AI is not free to operate. But it's luckily being funded by generous donors who without their support, the AI would not be able to live on.
 
+### Top Sponsors:
+1. Zuko - 24 USD
+
+Thank you to our very generous donors, for being able to keep the AI alive, and operational!
+You all da real heroes!
+
+
+***
+
 Currently, there is only support for one AI, called Aurora.
 This is hardcoded.
 
