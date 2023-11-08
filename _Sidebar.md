@@ -4,7 +4,7 @@
 * [Halo AI](https://github.com/Norway174/HaloArmory/wiki/Halo-AI)
 * [Halo Armory](https://github.com/Norway174/HaloArmory/wiki/Halo-Armory)
 * Halo Interface
-* Halo NPCs
+* [Logistics System](https://github.com/Norway174/HaloArmory/wiki/Logistics-System)
 * Halo Redux
 * Halo Ships
 * [Vehicle Pickup / Cargo System](https://github.com/Norway174/HaloArmory/wiki/Vehicle-Pickup-Cargo-System)
