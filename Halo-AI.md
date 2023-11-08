@@ -18,7 +18,7 @@ While everyone can see the AI Editor button. Only Super-Admins can see this wind
 
 From here, you can select Edit AI, or Edit Map Defintions.
 
-Map Definitions are not yet implemented. But eventually, it'll be a system where you can add various maps, and describe what they are to the AI. See [Args](#) for more informations.
+Map Definitions are not yet implemented. But eventually, it'll be a system where you can add various maps, and describe what they are to the AI. See [Arguments](https://github.com/Norway174/HaloArmory/wiki/Halo-AI/_edit#arguments) for more informations.
 
 3. ### Select Edit AI.
 
@@ -62,6 +62,17 @@ The Token limit also comes heavily into play here. The chat history will only be
 
 One Token is about 4 characters. Roughly. Read more about it here: https://platform.openai.com/docs/introduction/tokens
 
+# Arguments
+
+Both the AI Global Prompt, and the command Prompt support arguments. Which is a keyword, that will be replaced with something else before it's sent to the AI.
+
+Here are the supported arguments:
+
+* `{player}` = The nickname of the player who issued the command. Example: `MCPO Master Chief`
+* `{map}` = The map name. Example: `gm_construct`
+* `{ai-name}` = The AI's name. Example: `Aurora`
+* `{players}` = A list of all the players on the server. Example: `MCPO Master Chief, SGT Avery Johnson, CPT Miranda Keyes, `
+* `{map-details}` = Will eventually be the specific map details as defined in Map Definitions. Not yet implemented. The argument can be used safely, it just returns an empty string: `""`
 
 # Example:
 
