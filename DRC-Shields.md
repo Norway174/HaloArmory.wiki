@@ -37,7 +37,6 @@ TEAM_UNSC_SPARTAN = DarkRP.createJob("Spartan", {
         ply:SetRunSpeed( ply:GetRunSpeed() + 100 )
     end,
     spartan_shield = 500,
-    impactEffects = true,
 })
 ```
 
