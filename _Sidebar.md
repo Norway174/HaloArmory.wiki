@@ -2,7 +2,7 @@
 
 * [Character Persistence](https://github.com/Norway174/HaloArmory/wiki/Character-Persistence)
 * [Halo AI](https://github.com/Norway174/HaloArmory/wiki/Halo-AI)
-* Halo Armory
+* [Halo Armory](https://github.com/Norway174/HaloArmory/wiki/Halo-Armory)
 * Halo Interface
 * Halo NPCs
 * Halo Redux
