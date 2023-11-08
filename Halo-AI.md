@@ -1,5 +1,11 @@
 Possibly the first even real AI used in a HaloRP server for Gmod.
 
+# This whole page is outdated, and in need of a rewrite!
+
+
+***
+
+
 Backend, the AI is using ChatGPT-3.5Turbo model.
 It's not the best, but it's cheap.
 
