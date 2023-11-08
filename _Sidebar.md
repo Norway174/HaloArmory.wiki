@@ -2,6 +2,7 @@
 
 * [ATC](https://github.com/Norway174/HaloArmory/wiki/Air-Traffic-Controller)
 * [Character Persistence](https://github.com/Norway174/HaloArmory/wiki/Character-Persistence)
+* * [Character Creator](https://github.com/Norway174/HaloArmory/wiki/Character-Persistence#character-creator)
 * [Halo AI](https://github.com/Norway174/HaloArmory/wiki/Halo-AI)
 * [Halo Armory](https://github.com/Norway174/HaloArmory/wiki/Halo-Armory)
 * [Halo Interface](https://github.com/Norway174/HaloArmory/wiki/Halo-Interface)
