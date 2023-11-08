@@ -47,3 +47,7 @@ This modules also features a semi-complete and very basic character creator.
 It lets you input your first and last name, and select your playermodel.
 
 The character creator will only show if you do not have a saved character in the system.
+
+![20231108153134_1](https://github.com/Norway174/HaloArmory/assets/4808657/7679a40e-e694-4f2a-a2fc-335a7bd08e27)
+
+![20231108153149_1](https://github.com/Norway174/HaloArmory/assets/4808657/0c760c86-b6ee-483a-b50c-d40345918bf9)
