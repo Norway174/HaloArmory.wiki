@@ -39,7 +39,7 @@ It saves the following information:
 * License
 * Wanted
 * Wanted Reason
-* Shield (This is technically not DarkRP. This is a part of the shield system, which does use DarkRP.)
+* [Shield](https://github.com/Norway174/HaloArmory/wiki/Spartan-Shields) (This is technically not DarkRP. This is a part of the shield system, which does use DarkRP.)
 
 
 # Character Creator
