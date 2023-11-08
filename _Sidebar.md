@@ -19,3 +19,4 @@
 * [Health-Kit](https://github.com/Norway174/HaloArmory/wiki/Health%E2%80%90Kits#health-kit)
 * [Health-Kit Station](https://github.com/Norway174/HaloArmory/wiki/Health%E2%80%90Kits#health-kit-station)
 * [Text Screen](https://github.com/Norway174/HaloArmory/wiki/Text-Screen)
+* [Hackable Control Panel](https://github.com/Norway174/HaloArmory/wiki/Hackable-Control-Panel)
