@@ -9,3 +9,4 @@
 * [Halo Ships](https://github.com/Norway174/HaloArmory/wiki/Halo-Ships)
 * [Logistics System](https://github.com/Norway174/HaloArmory/wiki/Logistics-System)
 * [Vehicle Pickup / Cargo System](https://github.com/Norway174/HaloArmory/wiki/Vehicle-Pickup-Cargo-System)
+* [Spartan Shields](https://github.com/Norway174/HaloArmory/wiki/DRC-Shields)
