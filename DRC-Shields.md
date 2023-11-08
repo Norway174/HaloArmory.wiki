@@ -28,7 +28,7 @@ TEAM_UNSC_SPARTAN = DarkRP.createJob("Spartan", {
     PlayerSpawn = function(ply)
         ply:SetHealth( 100 )
         ply:SetMaxHealth( 100 )
-        ply:SetArmor( 150 ) -- Maybe silly to also set the armor in addition to the shield? Both are possible at the same time.
+        ply:SetArmor( 150 )
         ply:SetMaxArmor( 150 )
     end,
     PlayerLoadout = function(ply)
