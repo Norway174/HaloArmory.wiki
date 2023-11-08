@@ -8,7 +8,7 @@
 * [Halo Redux](https://github.com/Norway174/HaloArmory/wiki/Halo-Redux)
 * [Halo Ships](https://github.com/Norway174/HaloArmory/wiki/Halo-Ships)
 * [Logistics System](https://github.com/Norway174/HaloArmory/wiki/Logistics-System)
-* [Spartan Shields](https://github.com/Norway174/HaloArmory/wiki/DRC-Shields)
+* [Spartan Shields](https://github.com/Norway174/HaloArmory/wiki/Spartan-Shields)
 * [Vehicle Pickup / Cargo System](https://github.com/Norway174/HaloArmory/wiki/Vehicle-Pickup-Cargo-System)
 
 # Misc Items:
