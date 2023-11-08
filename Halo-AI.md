@@ -1,3 +1,5 @@
+_Looking for the old AI page? You can find it [here](https://github.com/Norway174/HaloArmory/wiki/Halo-AI-(OLD))._
+
 The AI system has been completely rewritten from ground up. To allow multiple AI's to co-exist and function.
 Eventually, the plan is to even let users be able to add their own AIs, without being able to edit other AI's. This would likely be restricted to a donator rank. And the user would likely have to supply their own API key.
 
