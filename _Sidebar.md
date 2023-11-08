@@ -18,4 +18,4 @@
 * [Auto-Doc](https://github.com/Norway174/HaloArmory/wiki/Auto%E2%80%90Doc)
 * [Health-Kit](https://github.com/Norway174/HaloArmory/wiki/Health%E2%80%90Kits#health-kit)
 * [Health-Kit Station](https://github.com/Norway174/HaloArmory/wiki/Health%E2%80%90Kits#health-kit-station)
-* [Sign](https://github.com/Norway174/HaloArmory/wiki/Sign)
+* [Text Screen](https://github.com/Norway174/HaloArmory/wiki/Text-Screen)
