@@ -1,4 +1,4 @@
-Draconic comes with a pretty nifty players Shield module.
+[Draconic Base](https://github.com/Vuthakral/Draconic_Base/wiki/Shield-System) comes with a pretty nifty players Shield module. And is a required addon for this module to function.
 
 This module adapts it for the HaloRP gamemode. And makes it only available for pre-defined jobs.
 
