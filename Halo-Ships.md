@@ -27,6 +27,13 @@ The only found model of a Covenant/SOS/Banished ship with an interior. I would l
 
 ![20231108185642_1](https://github.com/Norway174/HaloArmory/assets/4808657/73698127-9192-43cc-a643-dc6e32102cf2)
 
+## The Cube
+Just a small cube. A blank preset to create your own ship, or other creations.
+⚠️ NOT YET IMPLEMENTED! ⚠️
+
+![20231108192238_1](https://github.com/Norway174/HaloArmory/assets/4808657/83972e0d-2511-471d-93ce-8032ee4fa344)
+
+
 # Ship Attacher Tool
 
 By default, when you spawn a ship. It will not load any saved presets, or any attached props.
