@@ -1,15 +1,26 @@
-For now, this system is only useable with console commands. Which can be bound to keys for quick access.
+**NEW UPDATE:**
+Instead of using console commands, there are now new buttons in the C menu. Just hold C, and click on the Vehicle Cargo icon.
+And from there you have the Load Vehicle, and Unload Vehicle. Please note; these act as shortcuts for the commands below, which still work as normal. And are still suggested to use primarily.
+
+And you still have to be looking at a vehicle when using these buttons.
+
+![gmod_2023-11-08_03-53-30](https://github.com/Norway174/HaloArmory/assets/4808657/57581d9e-f46b-421d-a14f-4ecc674d461c)
+![2023-11-08_03-53-47](https://github.com/Norway174/HaloArmory/assets/4808657/4b1c96a2-bc3f-461f-970e-902d15b9be7d)
+
 
 The system works off a Whitelist for objects and entities it can pick up.
-Most commonly items on the list are:
+Most common items on the list are:
  * All Props
  * Simfphys Vehicles
  * Some smaller LFS Vehicles
  * A lot Custom Entities
 
+Please note, only unfrozen items will be picked up. If something is frozen with a PhysGun, it'll be simply be ignored.
+_In the past, you used to be able to pick up Frozen objects. And you could drop them either as Frozen, or issue an additional parameter to the Unload command to drop it unfrozen. This has been removed._
+
 If there is something that is not being picked up, that you think should be picked up. Feel free to create a new Issue request here: [Issue Tracker](https://github.com/Norway174/HaloArmory/issues)
 
-There are four commands to know related to the Cargo Pickup system;
+There are four console commands to know related to the Cargo Pickup system;
 
 1. `VEHICLE.PickupHUD`
 2. `VEHICLE.Load`
