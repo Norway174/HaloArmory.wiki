@@ -40,3 +40,10 @@ It saves the following information:
 * Wanted
 * Wanted Reason
 * Shield (This is technically not DarkRP. This is a part of the shield system, which does use DarkRP.)
+
+
+# Character Creator
+This modules also features a semi-complete and very basic character creator.
+It lets you input your first and last name, and select your playermodel.
+
+The character creator will only show if you do not have a saved character in the system.
