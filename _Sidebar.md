@@ -16,3 +16,5 @@
 * [Claim Screen](https://github.com/Norway174/HaloArmory/wiki/Claim-Screen)
 * [Flare](https://github.com/Norway174/HaloArmory/wiki/Flare)
 * [Auto-Doc](https://github.com/Norway174/HaloArmory/wiki/Auto-Doc)
+* [Health Kit](https://github.com/Norway174/HaloArmory/wiki/Health-Kits#health-kit)
+* [Health Kit Station](https://github.com/Norway174/HaloArmory/wiki/Health-Kits#health-kit-station)
