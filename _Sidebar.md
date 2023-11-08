@@ -14,3 +14,4 @@
 # Misc Items:
 * [Halo Armory](https://github.com/Norway174/HaloArmory/wiki/Halo-Armory)
 * [Claim Screen](https://github.com/Norway174/HaloArmory/wiki/Claim-Screen)
+* [Flare](https://github.com/Norway174/HaloArmory/wiki/Flare)
