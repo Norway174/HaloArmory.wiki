@@ -16,6 +16,7 @@
 * [Auto-Doc](https://github.com/Norway174/HaloArmory/wiki/Auto%E2%80%90Doc)
 * [Claim Screen](https://github.com/Norway174/HaloArmory/wiki/Claim-Screen)
 * [Cryopod](https://github.com/Norway174/HaloArmory/wiki/Cryopod)
+* [Fast Travel](https://github.com/Norway174/HaloArmory/wiki/Fast%E2%80%90Travel)
 * [Flare](https://github.com/Norway174/HaloArmory/wiki/Flare)
 * [Hackable Control Panel](https://github.com/Norway174/HaloArmory/wiki/Hackable-Control-Panel)
 * [Halo Armory](https://github.com/Norway174/HaloArmory/wiki/Halo-Armory)
