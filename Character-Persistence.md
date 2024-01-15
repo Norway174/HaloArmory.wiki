@@ -48,6 +48,10 @@ It lets you input your first and last name, and select your playermodel.
 
 The character creator will only show if you do not have a saved character in the system.
 
+The creator window can be opened anywhere with this console command: `HALOARMORY.Character.OPEN_GUI`
+
+By default, the creator is disabled for newly joining players. And can be enabled by setting this `HALOARMORY.PERSISTENCE.CHAR_CREATOR` console command to `1` on the server side. Set to `0` to disable.
+
 ![20231108153134_1](https://github.com/Norway174/HaloArmory/assets/4808657/7679a40e-e694-4f2a-a2fc-335a7bd08e27)
 
 ![20231108153149_1](https://github.com/Norway174/HaloArmory/assets/4808657/0c760c86-b6ee-483a-b50c-d40345918bf9)
