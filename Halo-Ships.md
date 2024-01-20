@@ -29,7 +29,6 @@ The only found model of a Covenant/SOS/Banished ship with an interior. I would l
 
 ## The Cube
 Just a small cube. A blank preset to create your own ship, or other creations.
-⚠️ NOT YET IMPLEMENTED! ⚠️
 
 ![20231108192238_1](https://github.com/Norway174/HaloArmory/assets/4808657/83972e0d-2511-471d-93ce-8032ee4fa344)
 
