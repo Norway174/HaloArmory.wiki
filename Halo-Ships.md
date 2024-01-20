@@ -47,6 +47,8 @@ The tool is very simple to use;
 * Left Click to attach a prop to the selected ship.
 * Right Click to un-attach a proper from the selected ship.
 
+If some reason, you can't use the Tool on a prop or entity. Hold the tool in your hand, with a ship selected. Then you can hold C, and right click the prop you want, and you should see a new option the context menu, called `HALOARMORY - Toggle Attach`. This will both attach and detach objects that the Toolgun otherwise doesn't seem to work with. (Especially the ODST Drop Pods.)
+
 # Presets
 
 To open the preset Manager, simply hold C, and right click a ship. And then select "Presets..."
