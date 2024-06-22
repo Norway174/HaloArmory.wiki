@@ -3,10 +3,8 @@
 HaloArmory is a custom Garry's Mod addon created by @Norway174.
 It offers a full suite of unique and fun additions to complement the HaloRP Gamemode.
 
-Currently, the addon remains closed-source and available for use for only a select few servers;
-
-* Forward Unto Dawn: https://discord.gg/BZk6nFjRjt (Currently active.)
-* Ronin Networks: https://discord.gg/Nf6JF5sFS3 (Inactive, & no longer running.)
+The addon is available for purchase on my Development server here:
+https://discord.gg/aBapcEjaDa
 
 
 
