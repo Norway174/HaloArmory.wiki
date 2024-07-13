@@ -1,3 +1,11 @@
+# ⚠️ DEPRECATED ⚠️
+This system is deprecated in HaloArmory. While the code is still included. It's been disabled.  
+Instead, it is advised to use the new and improved [CharacterPersistence](https://github.com/Norway174/CharacterPersistence) addon.
+
+
+***
+
+
 The Character system uses a modular hook based system to save & load data to and from a player.
 
 Currently, two pre-made modules are available.
