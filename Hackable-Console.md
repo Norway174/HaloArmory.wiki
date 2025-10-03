@@ -21,8 +21,9 @@ To start the hack:
 2. Then look at the color coded boxes on the console for each letter. If the box is grey. Then it means the letter is not at all used in the password. if it's yellow, then it means the letter is in the password, but in the wrong position. And if it's green, then it's correct letter, in the correct position.
 3. Keep guessing letters. Try not to use repeat letters if you've already guessed one. And keep the green letters in the same position. Just because a letter is green, doesn't mean it can't be changed again, if you guess another letter in it's position.
 4. To successfully Hack, you must make all the letters green. The computer will automatically close the GUI and switch to the Logged in Screen view.
-
-Congratulations! You've successfully hacked your first console!
+5. ...
+6a. Congratulations! You've successfully hacked your first console!
+6b. If you've run out of attempts. Fret not. Give the computer a few seconds to restart. And you can try again with a new random code.
 
 # Note for GMs setting up consoles
 Right now, the consoles don't really do anything by hacking them. But, they can still be used for events, with some creative roleplay.
