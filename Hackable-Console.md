@@ -22,8 +22,8 @@ To start the hack:
 3. Keep guessing letters. Try not to use repeat letters if you've already guessed one. And keep the green letters in the same position. Just because a letter is green, doesn't mean it can't be changed again, if you guess another letter in it's position.
 4. To successfully Hack, you must make all the letters green. The computer will automatically close the GUI and switch to the Logged in Screen view.
 5. ...
-6a. Congratulations! You've successfully hacked your first console!
-6b. If you've run out of attempts. Fret not. Give the computer a few seconds to restart. And you can try again with a new random code.
+6. A. Congratulations! You've successfully hacked your first console!  
+   B. If you've run out of attempts. Fret not. Give the computer a few seconds to restart. And you can try again with a new random code.
 
 # Note for GMs setting up consoles
 Right now, the consoles don't really do anything by hacking them. But, they can still be used for events, with some creative roleplay.
