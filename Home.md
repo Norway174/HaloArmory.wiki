@@ -20,20 +20,22 @@ For even more details, check out the features on the sidebar to the right. âž¡ï¸
 [ULX](https://steamcommunity.com/sharedfiles/filedetails/?id=557962280) is a soft dependency. You'll need it for some permissions related stuff.
 
 ### Addons
-* [Draconic Base](https://steamcommunity.com/sharedfiles/filedetails/?id=1847505933)  *(Required for Shields.)*
-* [Halo - Covenant Props & Entities](https://steamcommunity.com/sharedfiles/filedetails/?id=2896859937)
-* [Halo 3 Props Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=754733932)
-* [Halo Models](https://steamcommunity.com/sharedfiles/filedetails/?id=310526027)
-* [Halo Ship Prop Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1579080972)
-* [Halo UNSC Prop Pack - Halo 3 ODST](https://steamcommunity.com/sharedfiles/filedetails/?id=1832181569)
-* [Halo UNSC Prop Pack - Halo 3](https://steamcommunity.com/sharedfiles/filedetails/?id=1810303016)
-* [Halo UNSC Prop Pack - Halo 4](https://steamcommunity.com/sharedfiles/filedetails/?id=1810304039)
-* [Halo UNSC Prop Pack - Halo Reach](https://steamcommunity.com/sharedfiles/filedetails/?id=1810305449)
-* [Halo UNSC Prop Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=1567705816)
-* [HaloRP - Content](https://steamcommunity.com/sharedfiles/filedetails/?id=2851837932)
-* [Mobile Computing Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=213181442)
-* [UNSC Prop Pack Redux - Halo 2A](https://steamcommunity.com/sharedfiles/filedetails/?id=2847852497)
-* [UNSC Prop Pack Redux - Halo 3](https://steamcommunity.com/sharedfiles/filedetails/?id=2814515573)
+* [HaloRP - Content](https://steamcommunity.com/workshop/filedetails/?id=2851837932)
+* [Draconic Base](https://steamcommunity.com/workshop/filedetails/?id=1847505933) *Required for Shields*
+* [Mobile Computing Pack](https://steamcommunity.com/workshop/filedetails/?id=213181442)
+* [Halo Ship Prop Pack](https://steamcommunity.com/workshop/filedetails/?id=1579080972)
+* [Halo Models](https://steamcommunity.com/workshop/filedetails/?id=310526027)
+* [Halo Reach Model Pack](https://steamcommunity.com/workshop/filedetails/?id=753972615)
+* [Halo 3 Props Pack](https://steamcommunity.com/workshop/filedetails/?id=754733932)
+* [Halo UNSC Prop Pack](https://steamcommunity.com/workshop/filedetails/?id=1567705816)
+* [Halo UNSC Prop Pack - Halo 3](https://steamcommunity.com/workshop/filedetails/?id=1810303016)
+* [Halo UNSC Prop Pack - Halo 3 ODST](https://steamcommunity.com/workshop/filedetails/?id=1832181569)
+* [Halo UNSC Prop Pack - Halo 4](https://steamcommunity.com/workshop/filedetails/?id=1810304039)
+* [Halo UNSC Prop Pack - Halo Reach](https://steamcommunity.com/workshop/filedetails/?id=1810305449)
+* [UNSC Prop Pack Redux - Halo 3](https://steamcommunity.com/workshop/filedetails/?id=2814515573)
+* [UNSC Prop Pack Redux - Halo Reach](https://steamcommunity.com/workshop/filedetails/?id=2978964446)
+* [Halo - Covenant Props & Entities](https://steamcommunity.com/workshop/filedetails/?id=2896859937)
+* [Halo Covenant Prop Pack](https://steamcommunity.com/workshop/filedetails/?id=1637891551)
 
 **Please note:** This is not a 100% accurate list. This addon was made over a large time span, at a time when I didn't think I'd be releasing it. So the addon uses many random models from various Halo props packs. I am certain subscribing to all of these will stop any errors from occurring using this addon.
 
